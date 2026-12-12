@@ -1,0 +1,13 @@
+[
+  {
+    "name": "ask",
+    "description": "Ask a second vision model one self-contained question about one to four images. It sees only your prompt and the supplied images in order. Refer to the images by number when comparing views.",
+    "inputs": {
+      "images": "Array<Image>",
+      "prompt": "String"
+    },
+    "outputs": {
+      "answer": "String"
+    }
+  }
+]

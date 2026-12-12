@@ -1,0 +1,1467 @@
+{
+  "totals": {
+    "cold_seconds": 108.495,
+    "cold_errors": 0,
+    "cold_detect_requests": 65,
+    "cold_input_tokens": 141566,
+    "cold_output_tokens": 6402,
+    "cold_caption_requests": 37,
+    "warm_seconds": 0.179,
+    "warm_errors": 0,
+    "warm_detect_requests": 0,
+    "warm_caption_requests": 0,
+    "warm_detection_cache_hits": 17,
+    "warm_caption_cache_hits": 13,
+    "quality_correct": 8,
+    "quality_cases": 8,
+    "quality_rejected": 1,
+    "queries": 17,
+    "missing_reports": 0,
+    "references": 14,
+    "predictions": 17,
+    "tp": 12,
+    "fp": 5,
+    "fn": 2,
+    "focus_pass": 11,
+    "matched_clean": 12,
+    "captions": 13,
+    "matched_caption_pairs": 9,
+    "missing_captions": 0,
+    "negative_queries": 6,
+    "correct_absences": 4,
+    "focus_uncertain": 2,
+    "focus_reject": 4,
+    "clean_rejected": 3,
+    "precision": 0.7059,
+    "recall": 0.8571
+  },
+  "results": [
+    {
+      "scene": "coffee",
+      "target": "cup",
+      "name": "cup",
+      "reference": [
+        [
+          173,
+          18,
+          409,
+          309
+        ]
+      ],
+      "predictions": [
+        {
+          "bbox_px": [
+            171,
+            16,
+            408,
+            310
+          ],
+          "clear_coverage": 0.5476,
+          "edge_detail": 15.2249,
+          "reason": "clear",
+          "relative_sharpness": 0.5293,
+          "status": "pass",
+          "textured_tiles": 42,
+          "best_iou": 0.9774,
+          "matched_reference": 0,
+          "caption": "A close-up view of a small espresso cup with a glossy reddish-brown exterior and white interior rim, filled with coffee topped by a smooth, light-brown crema. The cup's curved handle is visible on the lower left, and a portion of a silver spoon rests against its right side, all set against the warm tones of the wooden table."
+        }
+      ],
+      "status": "detected"
+    },
+    {
+      "scene": "coffee",
+      "target": "spoon",
+      "name": "spoon",
+      "reference": [
+        [
+          326,
+          66,
+          427,
+          325
+        ]
+      ],
+      "predictions": [
+        {
+          "bbox_px": [
+            321,
+            64,
+            425,
+            326
+          ],
+          "clear_coverage": 0.6667,
+          "edge_detail": 19.9711,
+          "reason": "clear",
+          "relative_sharpness": 0.6943,
+          "status": "pass",
+          "textured_tiles": 12,
+          "best_iou": 0.9235,
+          "matched_reference": 0,
+          "caption": "A close-up view of a polished silver spoon resting on a reddish-brown saucer, positioned next to the side of a ceramic espresso cup. The spoon's reflective bowl catches bright highlights, while its slender handle extends upward along the edge of the cup."
+        }
+      ],
+      "status": "detected"
+    },
+    {
+      "scene": "coffee",
+      "target": "apple",
+      "name": "apple",
+      "reference": [],
+      "predictions": [],
+      "status": "absent"
+    },
+    {
+      "scene": "cat",
+      "target": "eye",
+      "name": "eye",
+      "reference": [
+        [
+          133,
+          84,
+          211,
+          151
+        ],
+        [
+          294,
+          108,
+          346,
+          166
+        ]
+      ],
+      "predictions": [
+        {
+          "bbox_px": [
+            126,
+            75,
+            208,
+            150
+          ],
+          "clear_coverage": 1.0,
+          "edge_detail": 15.3751,
+          "reason": "clear",
+          "relative_sharpness": 1.119,
+          "status": "pass",
+          "textured_tiles": 4,
+          "best_iou": 0.7703,
+          "matched_reference": 0,
+          "caption": "A close-up of a cat's eye, showing a large, vertically elongated dark pupil surrounded by a yellowish-green iris. The eye is framed by brown and grey striped fur, with a small reflection visible on the glossy surface of the eye."
+        },
+        {
+          "bbox_px": [
+            288,
+            105,
+            357,
+            165
+          ],
+          "clear_coverage": 1.0,
+          "edge_detail": 13.4366,
+          "reason": "clear",
+          "relative_sharpness": 0.978,
+          "status": "pass",
+          "textured_tiles": 2,
+          "best_iou": 0.7071,
+          "matched_reference": 1,
+          "caption": "A close-up of a tabby cat's eye, showing a large green-yellow iris surrounding a dark, vertically elongated pupil. The eye is framed by warm brown and tan fur, with the upper and lower eyelids visible as thin dark edges. A soft reflection is visible on the glossy surface of the cornea."
+        }
+      ],
+      "status": "detected"
+    },
+    {
+      "scene": "cat",
+      "target": "nose",
+      "name": "nose",
+      "reference": [
+        [
+          232,
+          222,
+          294,
+          265
+        ]
+      ],
+      "predictions": [
+        {
+          "bbox_px": [
+            234,
+            225,
+            298,
+            263
+          ],
+          "clear_coverage": 1.0,
+          "edge_detail": 9.4353,
+          "reason": "clear",
+          "relative_sharpness": 0.6867,
+          "status": "pass",
+          "textured_tiles": 1,
+          "best_iou": 0.8091,
+          "matched_reference": 0,
+          "caption": "A close-up of a tabby cat's nose, showing a small, triangular pink nose pad with a slightly textured surface. The nose is surrounded by short, light-colored fur, and the image captures the fine details of the nose's leathery texture and the subtle color variations across its surface."
+        }
+      ],
+      "status": "detected"
+    },
+    {
+      "scene": "cat",
+      "target": "face",
+      "name": "face",
+      "reference": [],
+      "predictions": [
+        {
+          "bbox_px": [
+            81,
+            36,
+            384,
+            279
+          ],
+          "clear_coverage": 0.6667,
+          "edge_detail": 8.8329,
+          "reason": "clear",
+          "relative_sharpness": 0.6429,
+          "status": "pass",
+          "textured_tiles": 42,
+          "best_iou": 0,
+          "matched_reference": null,
+          "caption": "A close-up of a tabby cat's face, showing its large green-yellow eyes with dark vertical pupils, a pink nose, and brown-and-grey striped fur across the forehead and muzzle. White whiskers extend from the sides of the face, and the framing captures the area from just above the eyes down to the chin."
+        }
+      ],
+      "status": "detected"
+    },
+    {
+      "scene": "astronaut",
+      "target": "patch",
+      "name": "patch",
+      "reference": [
+        [
+          133,
+          348,
+          209,
+          424
+        ]
+      ],
+      "predictions": [
+        {
+          "bbox_px": [
+            126,
+            337,
+            210,
+            428
+          ],
+          "clear_coverage": 1.0,
+          "edge_detail": 31.2527,
+          "reason": "clear",
+          "relative_sharpness": 0.9111,
+          "status": "pass",
+          "textured_tiles": 4,
+          "best_iou": 0.7556,
+          "matched_reference": 0,
+          "caption": "A close-up of a circular embroidered mission patch sewn onto an orange fabric suit. The patch has a deep purple field with a white border and white text around the edge reading \"COLLINS ADBY\" at the top and \"COLEMAN HAWLEY TURNER\" along the bottom. In the center are a white space shuttle with black markings flying over a small American flag, a white satellite-like object with extended panels above, and a white laurel wreath on the right."
+        }
+      ],
+      "status": "detected"
+    },
+    {
+      "scene": "astronaut",
+      "target": "face",
+      "name": "face",
+      "reference": [
+        [
+          169,
+          71,
+          277,
+          178
+        ]
+      ],
+      "predictions": [
+        {
+          "bbox_px": [
+            176,
+            74,
+            280,
+            187
+          ],
+          "clear_coverage": 0.6667,
+          "edge_detail": 18.2099,
+          "reason": "clear",
+          "relative_sharpness": 0.5309,
+          "status": "pass",
+          "textured_tiles": 6,
+          "best_iou": 0.8204,
+          "matched_reference": 0,
+          "caption": "A close-up of a smiling woman's face, framed from just above the eyebrows to the chin, with light brown hair visible at the edges. She has fair skin, brown eyes, and a broad smile showing her upper teeth, with soft studio lighting on her face."
+        }
+      ],
+      "status": "detected"
+    },
+    {
+      "scene": "astronaut",
+      "target": "eye",
+      "name": "eye",
+      "reference": [],
+      "predictions": [
+        {
+          "bbox_px": [
+            194,
+            101,
+            225,
+            114
+          ],
+          "clear_coverage": null,
+          "edge_detail": null,
+          "reason": "insufficient_texture",
+          "relative_sharpness": null,
+          "status": "uncertain",
+          "textured_tiles": 0,
+          "best_iou": 0,
+          "matched_reference": null,
+          "caption": "An extreme close-up of a single human eye, showing the brown iris and dark pupil, the upper and lower eyelids, and a few lashes, framed by pale skin and a hint of light brown hair at the left edge."
+        },
+        {
+          "bbox_px": [
+            250,
+            101,
+            281,
+            114
+          ],
+          "clear_coverage": null,
+          "edge_detail": null,
+          "reason": "insufficient_texture",
+          "relative_sharpness": null,
+          "status": "uncertain",
+          "textured_tiles": 0,
+          "best_iou": 0,
+          "matched_reference": null,
+          "caption": "An extreme close-up of a woman's right eye, showing the brown iris and dark pupil beneath a thin, arched eyebrow, with light skin and a few strands of light brown hair visible at the upper left edge."
+        }
+      ],
+      "status": "detected"
+    },
+    {
+      "scene": "rocket",
+      "target": "vehicle",
+      "name": "vehicle",
+      "reference": [
+        [
+          309,
+          125,
+          336,
+          408
+        ]
+      ],
+      "predictions": [
+        {
+          "bbox_px": [
+            300,
+            123,
+            340,
+            410
+          ],
+          "clear_coverage": 1.0,
+          "edge_detail": 19.3735,
+          "reason": "clear",
+          "relative_sharpness": 0.9489,
+          "status": "pass",
+          "textured_tiles": 7,
+          "best_iou": 0.6656,
+          "matched_reference": 0,
+          "caption": "A tall, white rocket stands vertically on a launch pad, its slender cylindrical body extending from a rounded nose cone at the top down to the base platform. The rocket is illuminated by bright ground lights, creating a warm glow along its lower section, while the upper portion remains in shadow against the deep blue sky."
+        }
+      ],
+      "status": "detected"
+    },
+    {
+      "scene": "rocket",
+      "target": "face",
+      "name": "face",
+      "reference": [],
+      "predictions": [],
+      "status": "absent"
+    },
+    {
+      "scene": "apple",
+      "target": "apple",
+      "name": "apple",
+      "reference": [
+        [
+          263,
+          259,
+          2107,
+          2136
+        ]
+      ],
+      "predictions": [
+        {
+          "bbox_px": [
+            251,
+            254,
+            2124,
+            2061
+          ],
+          "clear_coverage": 0.4243,
+          "edge_detail": 6.0254,
+          "reason": "clear",
+          "relative_sharpness": 0.5094,
+          "status": "pass",
+          "textured_tiles": 535,
+          "best_iou": 0.9432,
+          "matched_reference": 0,
+          "caption": "A close-up view of a red apple with yellow-green mottling, showing its glossy skin speckled with tiny light dots and a bright specular highlight near the upper center. A short brown-green stem protrudes from the stem cavity on the left side, and the fruit rests against a plain white background."
+        }
+      ],
+      "status": "detected"
+    },
+    {
+      "scene": "apple",
+      "target": "cup",
+      "name": "cup",
+      "reference": [],
+      "predictions": [],
+      "status": "absent"
+    },
+    {
+      "scene": "pair",
+      "target": "apple",
+      "name": "apple",
+      "reference": [
+        [
+          42,
+          41,
+          335,
+          339
+        ],
+        [
+          426,
+          41,
+          719,
+          339
+        ]
+      ],
+      "predictions": [
+        {
+          "bbox_px": [
+            36,
+            38,
+            337,
+            327
+          ],
+          "clear_coverage": 0.3617,
+          "edge_detail": 8.5608,
+          "reason": "low_relative_and_coverage",
+          "relative_sharpness": 0.481,
+          "status": "reject",
+          "textured_tiles": 47,
+          "best_iou": 0.9259,
+          "matched_reference": 0
+        },
+        {
+          "bbox_px": [
+            420,
+            38,
+            721,
+            327
+          ],
+          "clear_coverage": 0.3617,
+          "edge_detail": 8.5608,
+          "reason": "low_relative_and_coverage",
+          "relative_sharpness": 0.481,
+          "status": "reject",
+          "textured_tiles": 47,
+          "best_iou": 0.9259,
+          "matched_reference": 1
+        }
+      ],
+      "status": "detected"
+    },
+    {
+      "scene": "pair",
+      "target": "right",
+      "name": "right",
+      "reference": [
+        [
+          426,
+          41,
+          719,
+          339
+        ]
+      ],
+      "predictions": [
+        {
+          "bbox_px": [
+            420,
+            38,
+            722,
+            328
+          ],
+          "clear_coverage": 0.383,
+          "edge_detail": 8.5547,
+          "reason": "low_relative_and_coverage",
+          "relative_sharpness": 0.4806,
+          "status": "reject",
+          "textured_tiles": 47,
+          "best_iou": 0.9261,
+          "matched_reference": 0
+        }
+      ],
+      "status": "detected"
+    },
+    {
+      "scene": "pair",
+      "target": "eye",
+      "name": "eye",
+      "reference": [],
+      "predictions": [],
+      "status": "absent"
+    },
+    {
+      "scene": "mixed",
+      "target": "cup",
+      "name": "cup",
+      "reference": [
+        [
+          173,
+          18,
+          409,
+          309
+        ],
+        [
+          773,
+          18,
+          1009,
+          309
+        ]
+      ],
+      "predictions": [
+        {
+          "bbox_px": [
+            170,
+            14,
+            420,
+            120
+          ],
+          "clear_coverage": 0.6667,
+          "edge_detail": 13.5726,
+          "reason": "clear",
+          "relative_sharpness": 0.5934,
+          "status": "pass",
+          "textured_tiles": 12,
+          "best_iou": 0.3385,
+          "matched_reference": null,
+          "caption": "A close-up, high-angle view of the inside of a white ceramic espresso cup. The cup contains a small amount of dark brown coffee with a layer of light-brown crema settled at the bottom. The glossy white interior of the cup shows a few faint brown stains from the coffee. The cup is set on a wooden surface with a visible grain, and the edge of a silver spoon is visible to the right."
+        },
+        {
+          "bbox_px": [
+            768,
+            14,
+            1020,
+            120
+          ],
+          "clear_coverage": 0.0,
+          "edge_detail": 1.1018,
+          "reason": "low_detail",
+          "relative_sharpness": 0.0482,
+          "status": "reject",
+          "textured_tiles": 12,
+          "best_iou": 0.3375,
+          "matched_reference": null
+        }
+      ],
+      "status": "detected"
+    }
+  ],
+  "timing": {
+    "python": "3.12.3",
+    "pillow": "13.0.0",
+    "cases_sha256": "257e2ccedbf22fa04c08df50c2b2dc7b5cbfca6ae47d5cb165040bea5238c533",
+    "scenes": {
+      "coffee": {
+        "cold": {
+          "seconds": 29.617,
+          "quality": {
+            "kept": 1,
+            "quality": 0,
+            "errors": 0
+          },
+          "errors": 0,
+          "detections_reused": 0,
+          "captions": {
+            "written": 2,
+            "reused": 0,
+            "restored": 0,
+            "errors": 0
+          },
+          "detect_calls": [
+            {
+              "seconds": 17.149,
+              "input": 928,
+              "output": 40
+            },
+            {
+              "seconds": 1.066,
+              "input": 1280,
+              "output": 40
+            },
+            {
+              "seconds": 0.646,
+              "input": 1483,
+              "output": 54
+            },
+            {
+              "seconds": 0.272,
+              "input": 1562,
+              "output": 52
+            },
+            {
+              "seconds": 0.739,
+              "input": 926,
+              "output": 41
+            },
+            {
+              "seconds": 1.046,
+              "input": 1263,
+              "output": 41
+            },
+            {
+              "seconds": 0.649,
+              "input": 1467,
+              "output": 56
+            },
+            {
+              "seconds": 0.253,
+              "input": 1548,
+              "output": 53
+            },
+            {
+              "seconds": 0.707,
+              "input": 925,
+              "output": 39
+            },
+            {
+              "seconds": 1.048,
+              "input": 1412,
+              "output": 34
+            }
+          ],
+          "caption_calls": [
+            {
+              "seconds": 1.43,
+              "input": 932,
+              "output": 123
+            },
+            {
+              "seconds": 1.493,
+              "input": 1343,
+              "output": 92
+            },
+            {
+              "seconds": 1.203,
+              "input": 932,
+              "output": 108
+            },
+            {
+              "seconds": 1.306,
+              "input": 1317,
+              "output": 73
+            }
+          ],
+          "models": [
+            "qwen4-agent",
+            "qwen4-agent"
+          ]
+        },
+        "warm": {
+          "seconds": 0.02,
+          "quality": {
+            "kept": 0,
+            "quality": 0,
+            "errors": 0
+          },
+          "errors": 0,
+          "detections_reused": 3,
+          "captions": {
+            "written": 0,
+            "reused": 2,
+            "restored": 0,
+            "errors": 0
+          },
+          "detect_calls": [],
+          "caption_calls": [],
+          "models": [
+            "qwen4-agent",
+            "qwen4-agent"
+          ]
+        }
+      },
+      "cat": {
+        "cold": {
+          "seconds": 18.092,
+          "quality": {
+            "kept": 1,
+            "quality": 0,
+            "errors": 0
+          },
+          "errors": 0,
+          "detections_reused": 0,
+          "captions": {
+            "written": 4,
+            "reused": 0,
+            "restored": 0,
+            "errors": 0
+          },
+          "detect_calls": [
+            {
+              "seconds": 1.053,
+              "input": 829,
+              "output": 86
+            },
+            {
+              "seconds": 1.512,
+              "input": 1352,
+              "output": 80
+            },
+            {
+              "seconds": 0.305,
+              "input": 1457,
+              "output": 73
+            },
+            {
+              "seconds": 0.729,
+              "input": 819,
+              "output": 41
+            },
+            {
+              "seconds": 1.021,
+              "input": 1154,
+              "output": 41
+            },
+            {
+              "seconds": 0.645,
+              "input": 1350,
+              "output": 55
+            },
+            {
+              "seconds": 0.246,
+              "input": 1430,
+              "output": 53
+            },
+            {
+              "seconds": 0.666,
+              "input": 821,
+              "output": 39
+            },
+            {
+              "seconds": 0.976,
+              "input": 1206,
+              "output": 41
+            },
+            {
+              "seconds": 0.658,
+              "input": 1404,
+              "output": 56
+            },
+            {
+              "seconds": 0.229,
+              "input": 1485,
+              "output": 56
+            },
+            {
+              "seconds": 0.234,
+              "input": 1566,
+              "output": 56
+            },
+            {
+              "seconds": 0.252,
+              "input": 1647,
+              "output": 53
+            }
+          ],
+          "caption_calls": [
+            {
+              "seconds": 1.082,
+              "input": 830,
+              "output": 83
+            },
+            {
+              "seconds": 1.282,
+              "input": 1162,
+              "output": 71
+            },
+            {
+              "seconds": 0.989,
+              "input": 830,
+              "output": 98
+            },
+            {
+              "seconds": 1.307,
+              "input": 1193,
+              "output": 85
+            },
+            {
+              "seconds": 0.894,
+              "input": 830,
+              "output": 83
+            },
+            {
+              "seconds": 1.258,
+              "input": 1155,
+              "output": 86
+            },
+            {
+              "seconds": 1.001,
+              "input": 830,
+              "output": 98
+            },
+            {
+              "seconds": 1.27,
+              "input": 1188,
+              "output": 81
+            }
+          ],
+          "models": [
+            "qwen4-agent",
+            "qwen4-agent"
+          ]
+        },
+        "warm": {
+          "seconds": 0.019,
+          "quality": {
+            "kept": 0,
+            "quality": 0,
+            "errors": 0
+          },
+          "errors": 0,
+          "detections_reused": 3,
+          "captions": {
+            "written": 0,
+            "reused": 4,
+            "restored": 0,
+            "errors": 0
+          },
+          "detect_calls": [],
+          "caption_calls": [],
+          "models": [
+            "qwen4-agent",
+            "qwen4-agent"
+          ]
+        }
+      },
+      "astronaut": {
+        "cold": {
+          "seconds": 25.809,
+          "quality": {
+            "kept": 1,
+            "quality": 0,
+            "errors": 0
+          },
+          "errors": 0,
+          "detections_reused": 0,
+          "captions": {
+            "written": 4,
+            "reused": 0,
+            "restored": 0,
+            "errors": 0
+          },
+          "detect_calls": [
+            {
+              "seconds": 0.903,
+              "input": 958,
+              "output": 41
+            },
+            {
+              "seconds": 1.082,
+              "input": 1295,
+              "output": 41
+            },
+            {
+              "seconds": 0.739,
+              "input": 1493,
+              "output": 59
+            },
+            {
+              "seconds": 0.258,
+              "input": 1577,
+              "output": 53
+            },
+            {
+              "seconds": 0.8,
+              "input": 951,
+              "output": 40
+            },
+            {
+              "seconds": 1.098,
+              "input": 1285,
+              "output": 41
+            },
+            {
+              "seconds": 0.663,
+              "input": 1483,
+              "output": 55
+            },
+            {
+              "seconds": 0.255,
+              "input": 1563,
+              "output": 53
+            },
+            {
+              "seconds": 0.781,
+              "input": 959,
+              "output": 41
+            },
+            {
+              "seconds": 1.233,
+              "input": 1290,
+              "output": 86
+            },
+            {
+              "seconds": 0.977,
+              "input": 1684,
+              "output": 80
+            },
+            {
+              "seconds": 0.302,
+              "input": 1789,
+              "output": 73
+            }
+          ],
+          "caption_calls": [
+            {
+              "seconds": 1.478,
+              "input": 960,
+              "output": 135
+            },
+            {
+              "seconds": 1.197,
+              "input": 1403,
+              "output": 52
+            },
+            {
+              "seconds": 0.629,
+              "input": 1595,
+              "output": 52
+            },
+            {
+              "seconds": 0.603,
+              "input": 1789,
+              "output": 52
+            },
+            {
+              "seconds": 0.785,
+              "input": 1981,
+              "output": 67
+            },
+            {
+              "seconds": 1.287,
+              "input": 960,
+              "output": 116
+            },
+            {
+              "seconds": 1.115,
+              "input": 1366,
+              "output": 52
+            },
+            {
+              "seconds": 0.592,
+              "input": 1558,
+              "output": 51
+            },
+            {
+              "seconds": 0.582,
+              "input": 1747,
+              "output": 52
+            },
+            {
+              "seconds": 0.613,
+              "input": 1939,
+              "output": 52
+            },
+            {
+              "seconds": 0.606,
+              "input": 2138,
+              "output": 52
+            },
+            {
+              "seconds": 0.77,
+              "input": 2332,
+              "output": 61
+            },
+            {
+              "seconds": 1.355,
+              "input": 960,
+              "output": 122
+            },
+            {
+              "seconds": 1.322,
+              "input": 1364,
+              "output": 75
+            },
+            {
+              "seconds": 1.091,
+              "input": 960,
+              "output": 107
+            },
+            {
+              "seconds": 1.061,
+              "input": 1340,
+              "output": 50
+            },
+            {
+              "seconds": 1.058,
+              "input": 1522,
+              "output": 121
+            }
+          ],
+          "models": [
+            "qwen4-agent",
+            "qwen4-agent"
+          ]
+        },
+        "warm": {
+          "seconds": 0.02,
+          "quality": {
+            "kept": 0,
+            "quality": 0,
+            "errors": 0
+          },
+          "errors": 0,
+          "detections_reused": 3,
+          "captions": {
+            "written": 0,
+            "reused": 4,
+            "restored": 0,
+            "errors": 0
+          },
+          "detect_calls": [],
+          "caption_calls": [],
+          "models": [
+            "qwen4-agent",
+            "qwen4-agent"
+          ]
+        }
+      },
+      "rocket": {
+        "cold": {
+          "seconds": 8.676,
+          "quality": {
+            "kept": 1,
+            "quality": 0,
+            "errors": 0
+          },
+          "errors": 0,
+          "detections_reused": 0,
+          "captions": {
+            "written": 1,
+            "reused": 0,
+            "restored": 0,
+            "errors": 0
+          },
+          "detect_calls": [
+            {
+              "seconds": 0.934,
+              "input": 959,
+              "output": 41
+            },
+            {
+              "seconds": 1.059,
+              "input": 1299,
+              "output": 42
+            },
+            {
+              "seconds": 0.537,
+              "input": 1498,
+              "output": 41
+            },
+            {
+              "seconds": 0.669,
+              "input": 1696,
+              "output": 55
+            },
+            {
+              "seconds": 0.261,
+              "input": 1776,
+              "output": 53
+            },
+            {
+              "seconds": 0.726,
+              "input": 955,
+              "output": 39
+            },
+            {
+              "seconds": 1.113,
+              "input": 1474,
+              "output": 34
+            }
+          ],
+          "caption_calls": [
+            {
+              "seconds": 1.112,
+              "input": 964,
+              "output": 81
+            },
+            {
+              "seconds": 1.086,
+              "input": 1284,
+              "output": 52
+            },
+            {
+              "seconds": 0.942,
+              "input": 1506,
+              "output": 83
+            }
+          ],
+          "models": [
+            "qwen4-agent",
+            "qwen4-agent"
+          ]
+        },
+        "warm": {
+          "seconds": 0.028,
+          "quality": {
+            "kept": 0,
+            "quality": 0,
+            "errors": 0
+          },
+          "errors": 0,
+          "detections_reused": 2,
+          "captions": {
+            "written": 0,
+            "reused": 1,
+            "restored": 0,
+            "errors": 0
+          },
+          "detect_calls": [],
+          "caption_calls": [],
+          "models": [
+            "qwen4-agent",
+            "qwen4-agent"
+          ]
+        }
+      },
+      "apple": {
+        "cold": {
+          "seconds": 9.342,
+          "quality": {
+            "kept": 1,
+            "quality": 0,
+            "errors": 0
+          },
+          "errors": 0,
+          "detections_reused": 0,
+          "captions": {
+            "written": 1,
+            "reused": 0,
+            "restored": 0,
+            "errors": 0
+          },
+          "detect_calls": [
+            {
+              "seconds": 1.085,
+              "input": 1399,
+              "output": 39
+            },
+            {
+              "seconds": 1.49,
+              "input": 2038,
+              "output": 57
+            },
+            {
+              "seconds": 0.288,
+              "input": 2120,
+              "output": 53
+            },
+            {
+              "seconds": 0.828,
+              "input": 1402,
+              "output": 39
+            },
+            {
+              "seconds": 1.355,
+              "input": 2021,
+              "output": 34
+            }
+          ],
+          "caption_calls": [
+            {
+              "seconds": 1.167,
+              "input": 1404,
+              "output": 92
+            },
+            {
+              "seconds": 1.713,
+              "input": 2441,
+              "output": 83
+            }
+          ],
+          "models": [
+            "qwen4-agent",
+            "qwen4-agent"
+          ]
+        },
+        "warm": {
+          "seconds": 0.023,
+          "quality": {
+            "kept": 0,
+            "quality": 0,
+            "errors": 0
+          },
+          "errors": 0,
+          "detections_reused": 2,
+          "captions": {
+            "written": 0,
+            "reused": 1,
+            "restored": 0,
+            "errors": 0
+          },
+          "detect_calls": [],
+          "caption_calls": [],
+          "models": [
+            "qwen4-agent",
+            "qwen4-agent"
+          ]
+        }
+      },
+      "pair": {
+        "cold": {
+          "seconds": 8.987,
+          "quality": {
+            "kept": 1,
+            "quality": 0,
+            "errors": 0
+          },
+          "errors": 0,
+          "detections_reused": 0,
+          "captions": {
+            "written": 0,
+            "reused": 0,
+            "restored": 0,
+            "errors": 0
+          },
+          "detect_calls": [
+            {
+              "seconds": 0.839,
+              "input": 961,
+              "output": 39
+            },
+            {
+              "seconds": 1.128,
+              "input": 1400,
+              "output": 40
+            },
+            {
+              "seconds": 0.538,
+              "input": 1613,
+              "output": 41
+            },
+            {
+              "seconds": 0.633,
+              "input": 1829,
+              "output": 81
+            },
+            {
+              "seconds": 0.306,
+              "input": 1935,
+              "output": 72
+            },
+            {
+              "seconds": 0.739,
+              "input": 964,
+              "output": 41
+            },
+            {
+              "seconds": 1.182,
+              "input": 1361,
+              "output": 41
+            },
+            {
+              "seconds": 0.601,
+              "input": 1577,
+              "output": 57
+            },
+            {
+              "seconds": 0.223,
+              "input": 1659,
+              "output": 57
+            },
+            {
+              "seconds": 0.207,
+              "input": 1741,
+              "output": 38
+            },
+            {
+              "seconds": 0.244,
+              "input": 1804,
+              "output": 57
+            },
+            {
+              "seconds": 0.242,
+              "input": 1890,
+              "output": 49
+            },
+            {
+              "seconds": 0.721,
+              "input": 967,
+              "output": 39
+            },
+            {
+              "seconds": 1.056,
+              "input": 1406,
+              "output": 34
+            }
+          ],
+          "caption_calls": [],
+          "models": [
+            "qwen4-agent",
+            "qwen4-agent"
+          ]
+        },
+        "warm": {
+          "seconds": 0.018,
+          "quality": {
+            "kept": 0,
+            "quality": 0,
+            "errors": 0
+          },
+          "errors": 0,
+          "detections_reused": 3,
+          "captions": {
+            "written": 0,
+            "reused": 0,
+            "restored": 0,
+            "errors": 0
+          },
+          "detect_calls": [],
+          "caption_calls": [],
+          "models": [
+            "qwen4-agent",
+            "qwen4-agent"
+          ]
+        }
+      },
+      "mixed": {
+        "cold": {
+          "seconds": 7.787,
+          "quality": {
+            "kept": 1,
+            "quality": 0,
+            "errors": 0
+          },
+          "errors": 0,
+          "detections_reused": 0,
+          "captions": {
+            "written": 1,
+            "reused": 0,
+            "restored": 0,
+            "errors": 0
+          },
+          "detect_calls": [
+            {
+              "seconds": 1.041,
+              "input": 953,
+              "output": 84
+            },
+            {
+              "seconds": 1.508,
+              "input": 1466,
+              "output": 82
+            },
+            {
+              "seconds": 1.055,
+              "input": 1837,
+              "output": 84
+            },
+            {
+              "seconds": 0.335,
+              "input": 1946,
+              "output": 71
+            }
+          ],
+          "caption_calls": [
+            {
+              "seconds": 1.486,
+              "input": 956,
+              "output": 130
+            },
+            {
+              "seconds": 1.12,
+              "input": 1388,
+              "output": 50
+            },
+            {
+              "seconds": 0.961,
+              "input": 1580,
+              "output": 104
+            }
+          ],
+          "models": [
+            "qwen4-agent",
+            "qwen4-agent"
+          ]
+        },
+        "warm": {
+          "seconds": 0.027,
+          "quality": {
+            "kept": 0,
+            "quality": 0,
+            "errors": 0
+          },
+          "errors": 0,
+          "detections_reused": 1,
+          "captions": {
+            "written": 0,
+            "reused": 1,
+            "restored": 0,
+            "errors": 0
+          },
+          "detect_calls": [],
+          "caption_calls": [],
+          "models": [
+            "qwen4-agent",
+            "qwen4-agent"
+          ]
+        }
+      },
+      "blur": {
+        "cold": {
+          "seconds": 0.185,
+          "quality": {
+            "kept": 0,
+            "quality": 1,
+            "errors": 0
+          },
+          "errors": 0,
+          "detections_reused": 0,
+          "captions": {
+            "written": 0,
+            "reused": 0,
+            "restored": 0,
+            "errors": 0
+          },
+          "detect_calls": [],
+          "caption_calls": [],
+          "models": [
+            "qwen4-agent",
+            "qwen4-agent"
+          ]
+        },
+        "warm": {
+          "seconds": 0.024,
+          "quality": {
+            "kept": 0,
+            "quality": 0,
+            "errors": 0
+          },
+          "errors": 0,
+          "detections_reused": 0,
+          "captions": {
+            "written": 0,
+            "reused": 0,
+            "restored": 0,
+            "errors": 0
+          },
+          "detect_calls": [],
+          "caption_calls": [],
+          "models": [
+            "qwen4-agent",
+            "qwen4-agent"
+          ]
+        }
+      }
+    }
+  }
+}

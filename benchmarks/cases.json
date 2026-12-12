@@ -1,0 +1,30 @@
+{
+  "assets": {
+    "coffee.png": "cc02f8ca188b167c775a7101b5d767d1e71792cf762c33d6fa15a4599b5a8de7",
+    "chelsea.png": "596aa1e7cb875eb79f437e310381d26b338a81c2da23439704a73c4651e8c4bb",
+    "astronaut.png": "88431cd9653ccd539741b555fb0a46b61558b301d4110412b5bc28b5e3ea6cb5",
+    "rocket.jpg": "c2dd0de7c538df8d111e479619b129464d0269d0ae5fd18ca91d33a7fdfea95c",
+    "apple.jpg": "bfbaf6828607d9b94fb54056877497ac32926aa75c09de4abd61bc05ba24e2a7"
+  },
+  "targets": {
+    "cup": "每个咖啡杯单独框选，包括杯把和杯口，不含杯碟与勺子。",
+    "spoon": "找出贴近杯子的金属勺子，框住勺头和所有可见的勺柄。",
+    "eye": "找出每一只可见的猫眼，包含眼球和眼睑，左右眼独立框选，排除周围毛发。",
+    "nose": "猫脸上粉色或棕色的鼻尖，排除嘴巴和胡须。",
+    "patch": "宇航服上圆形的彩色任务臂章，只包含圆形的那枚，不要长方形的姓名牌。",
+    "face": "完整人脸，从额头到下巴，排除头发、颈部和头盔。",
+    "vehicle": "中央竖立的白色运载火箭，从最顶端到发射平台，排除两侧塔架。",
+    "apple": "紧贴每个红苹果的果实轮廓，分别给框。排除投影和果梗。",
+    "right": "只选并排的两个红苹果中位于画面右方的那个，排除投影和果梗。"
+  },
+  "scenes": {
+    "coffee": {"asset":"coffee.png","boxes":{"cup":[[173,18,409,309]],"spoon":[[326,66,427,325]],"apple":[]}},
+    "cat": {"asset":"chelsea.png","boxes":{"eye":[[133,84,211,151],[294,108,346,166]],"nose":[[232,222,294,265]],"face":[]}},
+    "astronaut": {"asset":"astronaut.png","boxes":{"patch":[[133,348,209,424]],"face":[[169,71,277,178]],"eye":[]}},
+    "rocket": {"asset":"rocket.jpg","boxes":{"vehicle":[[309,125,336,408]],"face":[]}},
+    "apple": {"asset":"apple.jpg","boxes":{"apple":[[263,259,2107,2136]],"cup":[]}},
+    "pair": {"asset":"apple.jpg","transform":"pair","boxes":{"apple":[[42,41,335,339],[426,41,719,339]],"right":[[426,41,719,339]],"eye":[]}},
+    "mixed": {"asset":"coffee.png","transform":"mixed","boxes":{"cup":[[173,18,409,309],[773,18,1009,309]]},"blurred":{"cup":[1]}},
+    "blur": {"asset":"coffee.png","transform":"blur","reject_image":true,"boxes":{"cup":[[173,18,409,309]]}}
+  }
+}

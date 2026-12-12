@@ -1,0 +1,461 @@
+[
+  {
+    "scene": "coffee",
+    "target": "cup",
+    "radius": 0,
+    "bbox_px": [
+      173,
+      18,
+      409,
+      309
+    ],
+    "textured_tiles": 42,
+    "edge_detail": 14.9287,
+    "relative_sharpness": 0.519,
+    "clear_coverage": 0.5238,
+    "status": "pass",
+    "reason": "clear"
+  },
+  {
+    "scene": "coffee",
+    "target": "cup",
+    "radius": 2,
+    "bbox_px": [
+      173,
+      18,
+      409,
+      309
+    ],
+    "textured_tiles": 40,
+    "edge_detail": 5.2599,
+    "relative_sharpness": 0.2333,
+    "clear_coverage": 0.025,
+    "status": "reject",
+    "reason": "low_relative_and_coverage"
+  },
+  {
+    "scene": "coffee",
+    "target": "cup",
+    "radius": 6,
+    "bbox_px": [
+      173,
+      18,
+      409,
+      309
+    ],
+    "textured_tiles": 40,
+    "edge_detail": 0.8196,
+    "relative_sharpness": 0.0362,
+    "clear_coverage": 0.0,
+    "status": "reject",
+    "reason": "low_detail"
+  },
+  {
+    "scene": "coffee",
+    "target": "spoon",
+    "radius": 0,
+    "bbox_px": [
+      326,
+      66,
+      427,
+      325
+    ],
+    "textured_tiles": 12,
+    "edge_detail": 20.1025,
+    "relative_sharpness": 0.6989,
+    "clear_coverage": 0.75,
+    "status": "pass",
+    "reason": "clear"
+  },
+  {
+    "scene": "coffee",
+    "target": "spoon",
+    "radius": 2,
+    "bbox_px": [
+      326,
+      66,
+      427,
+      325
+    ],
+    "textured_tiles": 12,
+    "edge_detail": 6.8057,
+    "relative_sharpness": 0.2967,
+    "clear_coverage": 0.0833,
+    "status": "reject",
+    "reason": "low_relative_and_coverage"
+  },
+  {
+    "scene": "coffee",
+    "target": "spoon",
+    "radius": 6,
+    "bbox_px": [
+      326,
+      66,
+      427,
+      325
+    ],
+    "textured_tiles": 12,
+    "edge_detail": 0.9352,
+    "relative_sharpness": 0.0408,
+    "clear_coverage": 0.0,
+    "status": "reject",
+    "reason": "low_detail"
+  },
+  {
+    "scene": "cat",
+    "target": "eye",
+    "radius": 0,
+    "bbox_px": [
+      133,
+      84,
+      211,
+      151
+    ],
+    "textured_tiles": 4,
+    "edge_detail": 15.3924,
+    "relative_sharpness": 1.1203,
+    "clear_coverage": 1.0,
+    "status": "pass",
+    "reason": "clear"
+  },
+  {
+    "scene": "cat",
+    "target": "eye",
+    "radius": 2,
+    "bbox_px": [
+      133,
+      84,
+      211,
+      151
+    ],
+    "textured_tiles": 4,
+    "edge_detail": 6.3979,
+    "relative_sharpness": 0.5147,
+    "clear_coverage": 0.5,
+    "status": "pass",
+    "reason": "clear"
+  },
+  {
+    "scene": "cat",
+    "target": "eye",
+    "radius": 6,
+    "bbox_px": [
+      133,
+      84,
+      211,
+      151
+    ],
+    "textured_tiles": 4,
+    "edge_detail": 0.8312,
+    "relative_sharpness": 0.0669,
+    "clear_coverage": 0.0,
+    "status": "reject",
+    "reason": "low_detail"
+  },
+  {
+    "scene": "cat",
+    "target": "eye",
+    "radius": 0,
+    "bbox_px": [
+      294,
+      108,
+      346,
+      166
+    ],
+    "textured_tiles": 1,
+    "edge_detail": 14.2731,
+    "relative_sharpness": 1.0388,
+    "clear_coverage": 1.0,
+    "status": "pass",
+    "reason": "clear"
+  },
+  {
+    "scene": "cat",
+    "target": "eye",
+    "radius": 2,
+    "bbox_px": [
+      294,
+      108,
+      346,
+      166
+    ],
+    "textured_tiles": 1,
+    "edge_detail": 6.7451,
+    "relative_sharpness": 0.4909,
+    "clear_coverage": 0.0,
+    "status": "reject",
+    "reason": "low_relative_and_coverage"
+  },
+  {
+    "scene": "cat",
+    "target": "eye",
+    "radius": 6,
+    "bbox_px": [
+      294,
+      108,
+      346,
+      166
+    ],
+    "textured_tiles": 1,
+    "edge_detail": 0.8629,
+    "relative_sharpness": 0.0628,
+    "clear_coverage": 0.0,
+    "status": "reject",
+    "reason": "low_detail"
+  },
+  {
+    "scene": "cat",
+    "target": "nose",
+    "radius": 0,
+    "bbox_px": [
+      232,
+      222,
+      294,
+      265
+    ],
+    "textured_tiles": 1,
+    "edge_detail": 9.8478,
+    "relative_sharpness": 0.7168,
+    "clear_coverage": 1.0,
+    "status": "pass",
+    "reason": "clear"
+  },
+  {
+    "scene": "cat",
+    "target": "nose",
+    "radius": 2,
+    "bbox_px": [
+      232,
+      222,
+      294,
+      265
+    ],
+    "textured_tiles": 1,
+    "edge_detail": 3.9177,
+    "relative_sharpness": 0.2851,
+    "clear_coverage": 0.0,
+    "status": "reject",
+    "reason": "low_relative_and_coverage"
+  },
+  {
+    "scene": "cat",
+    "target": "nose",
+    "radius": 6,
+    "bbox_px": [
+      232,
+      222,
+      294,
+      265
+    ],
+    "textured_tiles": 1,
+    "edge_detail": 0.6797,
+    "relative_sharpness": 0.0495,
+    "clear_coverage": 0.0,
+    "status": "reject",
+    "reason": "low_detail"
+  },
+  {
+    "scene": "astronaut",
+    "target": "patch",
+    "radius": 0,
+    "bbox_px": [
+      133,
+      348,
+      209,
+      424
+    ],
+    "textured_tiles": 4,
+    "edge_detail": 33.7441,
+    "relative_sharpness": 0.9838,
+    "clear_coverage": 1.0,
+    "status": "pass",
+    "reason": "clear"
+  },
+  {
+    "scene": "astronaut",
+    "target": "patch",
+    "radius": 2,
+    "bbox_px": [
+      133,
+      348,
+      209,
+      424
+    ],
+    "textured_tiles": 4,
+    "edge_detail": 8.8871,
+    "relative_sharpness": 0.2673,
+    "clear_coverage": 0.0,
+    "status": "reject",
+    "reason": "low_relative_and_coverage"
+  },
+  {
+    "scene": "astronaut",
+    "target": "patch",
+    "radius": 6,
+    "bbox_px": [
+      133,
+      348,
+      209,
+      424
+    ],
+    "textured_tiles": 4,
+    "edge_detail": 0.6508,
+    "relative_sharpness": 0.0196,
+    "clear_coverage": 0.0,
+    "status": "reject",
+    "reason": "low_detail"
+  },
+  {
+    "scene": "astronaut",
+    "target": "face",
+    "radius": 0,
+    "bbox_px": [
+      169,
+      71,
+      277,
+      178
+    ],
+    "textured_tiles": 9,
+    "edge_detail": 16.0997,
+    "relative_sharpness": 0.4694,
+    "clear_coverage": 0.4444,
+    "status": "pass",
+    "reason": "clear"
+  },
+  {
+    "scene": "astronaut",
+    "target": "face",
+    "radius": 2,
+    "bbox_px": [
+      169,
+      71,
+      277,
+      178
+    ],
+    "textured_tiles": 9,
+    "edge_detail": 5.4699,
+    "relative_sharpness": 0.1595,
+    "clear_coverage": 0.0,
+    "status": "reject",
+    "reason": "low_relative_and_coverage"
+  },
+  {
+    "scene": "astronaut",
+    "target": "face",
+    "radius": 6,
+    "bbox_px": [
+      169,
+      71,
+      277,
+      178
+    ],
+    "textured_tiles": 9,
+    "edge_detail": 0.4885,
+    "relative_sharpness": 0.0142,
+    "clear_coverage": 0.0,
+    "status": "reject",
+    "reason": "low_detail"
+  },
+  {
+    "scene": "rocket",
+    "target": "vehicle",
+    "radius": 0,
+    "bbox_px": [
+      309,
+      125,
+      336,
+      408
+    ],
+    "textured_tiles": 7,
+    "edge_detail": 18.5278,
+    "relative_sharpness": 0.9074,
+    "clear_coverage": 1.0,
+    "status": "pass",
+    "reason": "clear"
+  },
+  {
+    "scene": "rocket",
+    "target": "vehicle",
+    "radius": 2,
+    "bbox_px": [
+      309,
+      125,
+      336,
+      408
+    ],
+    "textured_tiles": 7,
+    "edge_detail": 5.524,
+    "relative_sharpness": 0.2942,
+    "clear_coverage": 0.0,
+    "status": "reject",
+    "reason": "low_relative_and_coverage"
+  },
+  {
+    "scene": "rocket",
+    "target": "vehicle",
+    "radius": 6,
+    "bbox_px": [
+      309,
+      125,
+      336,
+      408
+    ],
+    "textured_tiles": 7,
+    "edge_detail": 1.0799,
+    "relative_sharpness": 0.0575,
+    "clear_coverage": 0.0,
+    "status": "reject",
+    "reason": "low_detail"
+  },
+  {
+    "scene": "apple",
+    "target": "apple",
+    "radius": 0,
+    "bbox_px": [
+      263,
+      259,
+      2107,
+      2136
+    ],
+    "textured_tiles": 546,
+    "edge_detail": 5.9721,
+    "relative_sharpness": 0.5049,
+    "clear_coverage": 0.4121,
+    "status": "pass",
+    "reason": "clear"
+  },
+  {
+    "scene": "apple",
+    "target": "apple",
+    "radius": 2,
+    "bbox_px": [
+      263,
+      259,
+      2107,
+      2136
+    ],
+    "textured_tiles": 546,
+    "edge_detail": 4.0828,
+    "relative_sharpness": 0.5251,
+    "clear_coverage": 0.456,
+    "status": "pass",
+    "reason": "clear"
+  },
+  {
+    "scene": "apple",
+    "target": "apple",
+    "radius": 6,
+    "bbox_px": [
+      263,
+      259,
+      2107,
+      2136
+    ],
+    "textured_tiles": 544,
+    "edge_detail": 1.1901,
+    "relative_sharpness": 0.4596,
+    "clear_coverage": 0.0202,
+    "status": "reject",
+    "reason": "low_detail"
+  }
+]

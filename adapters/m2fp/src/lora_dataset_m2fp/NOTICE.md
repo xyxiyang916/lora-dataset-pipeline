@@ -1,0 +1,7 @@
+# M2FP inference code
+
+This directory contains the CPU inference subset adapted from [ModelScope, commit d5e038e15ac9166ba23091c07265b165b8b5543e](https://github.com/modelscope/modelscope/tree/d5e038e15ac9166ba23091c07265b165b8b5543e/modelscope/models/cv/image_human_parsing), based in part on [M2FP by Lu Yang and collaborators](https://github.com/soeaver/M2FP). The Mask2Former portions are accompanied by LICENSE-Mask2Former (MIT). Original attribution and per-file notices are retained. See LICENSE (Apache-2.0) and LICENSE-M2FP (CC BY-NC 4.0) in this directory. The latter includes a noncommercial condition.
+
+The local adaptation removes the training registry, uses the Transformers PyTorch deformable-attention implementation, restores frozen-normalization counters for the released R101 checkpoint, and loads the state dictionary with weights_only=True. Model weights are distributed separately by their publisher.
+
+The original ModelScope [network implementation](https://github.com/modelscope/modelscope/blob/d5e038e15ac9166ba23091c07265b165b8b5543e/modelscope/models/cv/image_human_parsing/m2fp_net.py) identifies the M2FP-derived code in `net.py`. The adapter updates the autocast decorator in `encoder.py`, adds the local `predictor.py` bridge, and packages the modified inference modules independently of the pipeline. Keep this notice and the included [Apache-2.0](LICENSE), [CC BY-NC 4.0](LICENSE-M2FP), and [MIT](LICENSE-Mask2Former) license texts with redistributed copies.

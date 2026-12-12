@@ -1,0 +1,33 @@
+# 调整后保存，下次运行按新阈值复评 input 和 process/quality。
+# 下方箭头表示提高通过率的调整方向。反向调整会收紧筛选。
+# 任意一项未通过即进入对应的原因目录，多项命中时同图使用硬链接。
+
+[thresholds]
+# 清晰度 low_detail：边缘细节分数低于下限时筛出。
+min_edge_detail = 2.5              # ↓ 减小可提高通过率，最低 0
+
+# 噪点 high_noise：亮度噪声超过上限时筛出。
+max_noise_sigma = 12.0             # ↑ 增大可提高通过率
+
+# 过暗 too_dark：亮度中位数 ≤ 下列上限，且极暗像素（亮度 ≤ 2）占比 ≥ 下列比例。
+dark_median = 35                   # ↓ 减小可提高通过率
+min_shadow_clip_fraction = 0.20    # ↑ 增大可提高通过率，0.20 代表 20%
+
+# 过亮 too_bright：亮度中位数 ≥ 下列下限，且极亮像素（亮度 ≥ 253）占比 ≥ 下列比例。
+bright_median = 220                # ↑ 增大可提高通过率
+min_highlight_clip_fraction = 0.20 # ↑ 增大可提高通过率
+
+# 低对比度 low_contrast：亮度跨度和标准差均低于各自下限时筛出。
+min_percentile_span = 30           # ↓ 减小可提高通过率，跨度为 P95 − P05
+min_rms_contrast = 10.0            # ↓ 减小可提高通过率，亮度标准差
+
+# 比例范围 0–1，亮度及对比度范围 0–255，dark_median 须小于 bright_median。
+
+# 检测后的逐框清晰度检查。只筛选裁剪区域，原图仍在 input。
+# 低于绝对下限，或相对清晰度和清晰覆盖率同时不足时，裁剪图进入 process/clear。
+# 有效纹理不足时保留，标记为 uncertain。三个下限均可调低以提高通过率。
+[focus]
+enabled = true                  # false 关闭逐框筛选
+min_edge_detail = 2.5           # 框内有效网格的平均边缘细节，最低 0
+min_relative_sharpness = 0.5    # 框内细节相对全图有效网格 P95 的下限，0–1
+min_clear_coverage = 0.4        # 框内达到清晰标准的有效网格占比下限，0–1

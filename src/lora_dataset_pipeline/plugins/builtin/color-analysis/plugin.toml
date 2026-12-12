@@ -1,0 +1,4 @@
+kind = "function"
+script = "handler.py"
+tools = ["palette"]
+timeout = 30

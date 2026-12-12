@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lora-dataset-m2fp"
+version = "0.1.0"
+description = "Optional CPU inference adapter for M2FP CIHP human parsing"
+requires-python = ">=3.11"
+readme = "README.md"
+license = {text = "Includes CC BY-NC 4.0, Apache-2.0 and MIT components. See lora_dataset_m2fp/NOTICE.md."}
+dependencies = [
+    "Pillow>=10.3,<14",
+    "numpy>=1.26,<3",
+    "torch==2.9.1",
+    "torchvision==0.24.1",
+    "transformers==5.14.1",
+    "scipy>=1.12,<2",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+lora_dataset_m2fp = ["LICENSE*", "NOTICE.md"]

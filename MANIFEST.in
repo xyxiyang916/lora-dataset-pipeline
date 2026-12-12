@@ -1,0 +1,14 @@
+include LICENSE THIRD_PARTY_NOTICES.md README.md README.zh-CN.md CONTRIBUTING.md SECURITY.md
+include examples/grounding.md examples/palette_tool.py examples/plugins.md examples/segmentation.md
+include tests/test_*.py
+include benchmarks/README.md benchmarks/cases.json benchmarks/names.zh.json benchmarks/*.py
+include benchmarks/baseline/detect.md benchmarks/baseline/caption.md
+include benchmarks/results/baseline.json benchmarks/results/default.json benchmarks/results/chinese-names.json benchmarks/results/focus.json benchmarks/results/segmentation.json
+prune adapters
+prune benchmarks/work
+
+include scripts/check_dist.py scripts/github_zip.py
+global-exclude .env .env.*
+include .env.example src/lora_dataset_pipeline/.env.example
+include src/lora_dataset_pipeline/plugins/builtin/segmentation/.env.example
+include src/lora_dataset_pipeline/plugins/builtin/vision-review/.env.example

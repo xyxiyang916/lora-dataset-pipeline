@@ -1,0 +1,51 @@
+name: Test installed distribution
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  linux:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ['3.11', '3.12', '3.13']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install build
+      - name: Add synthetic private files to check package exclusions
+        run: |
+          printf '%s\n' 'LLM_API_KEY=packaging-canary' > .env
+          cp .env .env.local
+          cp .env src/lora_dataset_pipeline/.env
+          cp .env src/lora_dataset_pipeline/.env.local
+          builtin=src/lora_dataset_pipeline/plugins/builtin
+          cp .env "$builtin/segmentation/.env"
+          cp .env "$builtin/vision-review/.env.local"
+          cp .env "$builtin/color-analysis/local.json"
+          cp .env "$builtin/image-ops/local.toml"
+          mkdir "$builtin/unpublished"
+          cp .env "$builtin/unpublished/.env.example"
+          cp .env "$builtin/unpublished/plugin.toml"
+      - run: python -m build
+      - run: python scripts/github_zip.py dist
+      - name: Install the wheel and exercise the command line
+        run: |
+          mv .env "$RUNNER_TEMP/packaging-canary"
+          python -m pip install dist/*.whl
+          if [ "${{ matrix.python }}" = "3.12" ]; then python -m pip install "mcp>=1.25,<2"; fi
+          export LORA_ROOT="$RUNNER_TEMP/smoke-test"
+          lora-dataset env-example | cmp - .env.example
+          lora-dataset doctor
+          lora-dataset run --dry-run
+          test ! -e "$LORA_ROOT"
+          lora-dataset init
+          for file in plugin.toml tools.json; do
+            cmp "$LORA_ROOT/plugins/image-ops/$file" "src/lora_dataset_pipeline/plugins/builtin/image-ops/$file"
+          done
+          lora-dataset plugin-env > "$RUNNER_TEMP/plugin-keys"
+          awk '/^#/ || /^$/ || /^SEGMENTATION_(PYTHON|MODELS_DIR)=$/ {next} {exit 1}' "$RUNNER_TEMP/plugin-keys"
+          lora-dataset run
+          lora-dataset status
+          python -m unittest discover -s tests -v

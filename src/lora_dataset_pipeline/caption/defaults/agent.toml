@@ -1,0 +1,4 @@
+# Deployment settings belong in .env. This file controls agent behavior.
+max_turns = 7
+max_tokens = 1024
+temperature = 0.0

@@ -1,0 +1,3 @@
+kind = "builtin"
+provider = "image-ops"
+tools = ["inspect", "crop", "resize", "overlay", "apply_mask", "threshold_mask", "invert_mask", "draw_boxes"]

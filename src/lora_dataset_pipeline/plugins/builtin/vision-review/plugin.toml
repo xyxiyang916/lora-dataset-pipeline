@@ -1,0 +1,10 @@
+# The primary agent may ask this model to verify an ambiguous visual detail.
+kind = "vision"
+alias = "second_opinion"
+env_prefix = "VISION_AUX"
+description = "Check ambiguous details such as small text or patterns."
+max_calls = 2
+max_tokens = 256
+temperature = 0.0
+timeout = 60
+version = "2"

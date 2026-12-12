@@ -1,0 +1,4 @@
+# Choose tool packages from <dataset>/plugins/. 未列出的插件保持关闭。
+# Available examples: "image-ops", "vision-review", "segmentation", "color-analysis".
+[plugins]
+enabled = ["image-ops"]

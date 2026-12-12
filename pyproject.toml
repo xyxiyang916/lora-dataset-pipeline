@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lora-dataset-pipeline"
+version = "0.1.0a6"
+description = "Text-guided detection, region focus checks and contextual captions for LoRA datasets"
+requires-python = ">=3.11"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
+classifiers = ["Operating System :: POSIX :: Linux"]
+dependencies = ["Pillow>=10.3,<14", "numpy>=1.26,<3", "opencv-python-headless>=4.10,<5", "jsonschema>=4.18,<5", "PyYAML>=6,<7", "pyvips[binary]>=3.1,<4", "python-dotenv>=1.0,<2"]
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.25,<2"]
+segmentation = ["torch==2.9.1", "torchvision==0.24.1", "transformers==5.14.1", "scipy>=1.12,<2"]
+
+[project.scripts]
+lora-dataset = "lora_dataset_pipeline.cli:main"
+
+[tool.setuptools]
+include-package-data = false
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["lora_dataset_pipeline", "lora_dataset_pipeline.*"]
+exclude = ["lora_dataset_pipeline.plugins.builtin", "lora_dataset_pipeline.plugins.builtin.*"]
+namespaces = false
+
+[tool.setuptools.package-data]
+lora_dataset_pipeline = [
+    ".env.example", "defaults.toml", "segmentation/models.lock.json",
+    "detection/defaults/system.md", "detection/defaults/tools.json",
+    "detection/defaults/agent.toml", "detection/defaults/plugins.toml",
+    "detection/defaults/scripts/recipe_face_m2fp.recipe", "detection/defaults/scripts/recipe_object_overlay.recipe",
+    "caption/defaults/system.md", "caption/defaults/tools.json",
+    "caption/defaults/agent.toml", "caption/defaults/plugins.toml",
+    "plugins/builtin/color-analysis/plugin.toml", "plugins/builtin/color-analysis/tools.json",
+    "plugins/builtin/color-analysis/handler.py",
+    "plugins/builtin/image-ops/plugin.toml", "plugins/builtin/image-ops/tools.json",
+    "plugins/builtin/segmentation/plugin.toml", "plugins/builtin/segmentation/tools.json",
+    "plugins/builtin/segmentation/.env.example",
+    "plugins/builtin/vision-review/plugin.toml", "plugins/builtin/vision-review/tools.json",
+    "plugins/builtin/vision-review/prompt.md", "plugins/builtin/vision-review/.env.example",
+]

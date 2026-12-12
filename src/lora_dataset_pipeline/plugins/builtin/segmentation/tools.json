@@ -1,0 +1,54 @@
+[
+  {
+    "type": "function",
+    "function": {
+      "name": "segment",
+      "description": "Get mask-derived instance boxes in xyxy 0..1000 for this image. Verify candidates against visible evidence. For SAM3 use a short English object noun, translating the target if needed. For M2FP use one exact label from Human, Face, Hat, Hair, Gloves, Sunglasses, UpperClothes, Dress, Coat, Socks, Pants, Torso-skin, Scarf, Skirt, Left-arm, Right-arm, Left-leg, Right-leg, Left-shoe, Right-shoe.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "model": {
+            "type": "string",
+            "enum": [
+              "sam3",
+              "m2fp-r101-cihp"
+            ]
+          },
+          "concept": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 100
+          }
+        },
+        "required": [
+          "model",
+          "concept"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "define_tool",
+      "description": "Register a reusable local image-tool script. Name starts with recipe_. First line sam3(concept) or m2fp(concept); optional second line overlay() or zoom_best().",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "script": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "name",
+          "script"
+        ],
+        "additionalProperties": false
+      }
+    }
+  }
+]

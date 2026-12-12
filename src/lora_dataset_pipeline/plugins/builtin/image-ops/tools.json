@@ -1,0 +1,52 @@
+[
+  {
+    "name": "inspect",
+    "description": "Preview one image and report its pixel dimensions. Request only width and height to skip the preview.",
+    "inputs": {"image": "Image"},
+    "outputs": {"image": "Image", "width": "Number", "height": "Number"}
+  },
+  {
+    "name": "crop",
+    "description": "Crop the supplied image using integer xyxy coordinates in 0..1000 relative to that image.",
+    "inputs": {"image": "Image", "box": "Array<Number>"},
+    "outputs": {"image": "Image"}
+  },
+  {
+    "name": "resize",
+    "description": "Resize to exact integer pixel dimensions, at most 4096 per side and 16 million pixels. Grayscale masks use nearest neighbor.",
+    "inputs": {"image": "Image", "width": "Number", "height": "Number"},
+    "outputs": {"image": "Image"}
+  },
+  {
+    "name": "overlay",
+    "description": "Composite a same-size layer over the image, respecting transparency. Opacity is 0..1 and defaults to 0.5.",
+    "inputs": {"image": "Image", "layer": "Image", "opacity": "Number"},
+    "optional": ["opacity"],
+    "outputs": {"image": "Image"}
+  },
+  {
+    "name": "apply_mask",
+    "description": "Make a transparent cutout using a same-size grayscale mask. White keeps the image, black hides it, gray reduces opacity.",
+    "inputs": {"image": "Image", "mask": "Image"},
+    "outputs": {"image": "Image"}
+  },
+  {
+    "name": "threshold_mask",
+    "description": "Select pixels whose grayscale intensity reaches the integer threshold (0..255, default 128). Return a binary mask, selected fraction and integer xyxy bounds in 0..1000, or [] if empty.",
+    "inputs": {"image": "Image", "threshold": "Number"},
+    "optional": ["threshold"],
+    "outputs": {"mask": "Image", "box": "Array<Number>", "coverage": "Number"}
+  },
+  {
+    "name": "invert_mask",
+    "description": "Invert grayscale intensities. Return the inverted mask, fraction of nonzero pixels and their integer xyxy bounds in 0..1000, or [] if empty.",
+    "inputs": {"mask": "Image"},
+    "outputs": {"mask": "Image", "box": "Array<Number>", "coverage": "Number"}
+  },
+  {
+    "name": "draw_boxes",
+    "description": "Draw 1..100 red outlines using integer xyxy boxes in 0..1000 relative to the supplied image.",
+    "inputs": {"image": "Image", "boxes": "Array<Array<Number>>"},
+    "outputs": {"image": "Image"}
+  }
+]

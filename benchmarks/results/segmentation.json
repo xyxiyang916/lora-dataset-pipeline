@@ -1,0 +1,40 @@
+[
+  {
+    "scene": "astronaut",
+    "concept": "Face",
+    "seconds": 1.869,
+    "status": "hit",
+    "boxes": [
+      {
+        "bbox": [
+          171,
+          75,
+          280,
+          180
+        ],
+        "score": 0.9871792197227478
+      }
+    ],
+    "model": "m2fp-r101-cihp",
+    "revision": "d1453bc54fead53d7c859fb93d306566a7ae0148"
+  },
+  {
+    "scene": "coffee",
+    "concept": "coffee cup",
+    "seconds": 14.133,
+    "status": "hit",
+    "boxes": [
+      {
+        "bbox": [
+          173,
+          18,
+          408,
+          308
+        ],
+        "score": 0.9284886121749878
+      }
+    ],
+    "model": "sam3",
+    "revision": "96f3e1b404ba14f2cfac60ee6ae87c269a7b7923"
+  }
+]

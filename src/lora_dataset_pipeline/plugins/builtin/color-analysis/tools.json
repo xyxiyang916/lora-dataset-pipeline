@@ -1,0 +1,9 @@
+[
+  {
+    "name": "palette",
+    "description": "Measure dominant RGB colors and their pixel counts, ignoring fully transparent pixels. Optional count is an integer 1 to 8, default 3.",
+    "inputs": {"image": "Image", "count": "Number"},
+    "optional": ["count"],
+    "outputs": {"colors": "Array<Object>", "sample_size": "Array<Number>"}
+  }
+]
